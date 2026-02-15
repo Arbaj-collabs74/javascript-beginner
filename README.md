@@ -1,0 +1,2 @@
+# javascript-beginner
+basic js 
